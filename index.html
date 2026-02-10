@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Alex Rivera | Front-End Developer Portfolio</title>
+		<meta
+			name="description"
+			content="Portfolio of Alex Rivera, a front-end developer showcasing projects, skills, and contact information."
+		/>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="demo-box">Alex Rivera</div>
+			<nav role="navigation" aria-label="Primary" class="site-nav">
+				<button
+					class="nav-toggle"
+					type="button"
+					aria-label="Open menu"
+					aria-expanded="false"
+				>
+					<span class="nav-toggle__bar"></span>
+				</button>
+				<ul class="nav-list">
+					<li><a href="#about-me">About</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+		<main>
+			<section id="about-me">
+				<h2>About Me</h2>
+				<p>
+					I am a front-end developer who builds accessible, responsive web
+					experiences with clean HTML, modern CSS, and thoughtful JavaScript.
+				</p>
+			</section>
+			<section id="projects">
+				<h2>Projects</h2>
+				<div class="project-filters" role="group" aria-label="Filter projects">
+					<button class="filter-button" type="button" data-filter="all" aria-pressed="true">
+						All
+					</button>
+					<button class="filter-button" type="button" data-filter="web-app" aria-pressed="false">
+						Web Apps
+					</button>
+					<button class="filter-button" type="button" data-filter="marketing" aria-pressed="false">
+						Marketing
+					</button>
+				</div>
+				<article data-category="web-app">
+					<figure>
+						<button
+							class="project-image-button"
+							type="button"
+							data-title="Task Management Dashboard"
+							aria-label="Open project preview: Task Management Dashboard"
+						>
+							<img
+								src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23f1e6dc'/><rect x='48' y='64' width='544' height='232' rx='16' fill='%23ffffff' stroke='%23c96b4b' stroke-width='3'/><rect x='80' y='100' width='220' height='20' fill='%232f4f4f'/><rect x='80' y='140' width='360' height='14' fill='%235b5b5b'/><rect x='80' y='170' width='320' height='14' fill='%235b5b5b'/><rect x='80' y='200' width='260' height='14' fill='%235b5b5b'/></svg>"
+								alt="Preview of a task management dashboard project"
+							/>
+						</button>
+						<figcaption>Task Management Dashboard</figcaption>
+					</figure>
+					<p>
+						A productivity web app with filtering, drag-and-drop, and local
+						storage support.
+					</p>
+				</article>
+				<article data-category="marketing">
+					<figure>
+						<button
+							class="project-image-button"
+							type="button"
+							data-title="Restaurant Landing Page"
+							aria-label="Open project preview: Restaurant Landing Page"
+						>
+							<img
+								src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23ffe1cc'/><rect x='40' y='60' width='560' height='240' rx='18' fill='%23ffffff' stroke='%232f4f4f' stroke-width='3'/><circle cx='140' cy='170' r='60' fill='%23c96b4b'/><rect x='240' y='120' width='300' height='18' fill='%232f4f4f'/><rect x='240' y='150' width='260' height='12' fill='%235b5b5b'/><rect x='240' y='175' width='230' height='12' fill='%235b5b5b'/><rect x='240' y='200' width='200' height='12' fill='%235b5b5b'/></svg>"
+								alt="Preview of a restaurant landing page project"
+							/>
+						</button>
+						<figcaption>Restaurant Landing Page</figcaption>
+					</figure>
+					<p>
+						A responsive marketing site with a bold hero section and online
+						reservation call-to-action.
+					</p>
+				</article>
+			</section>
+			<section id="skills">
+				<h2>Skills</h2>
+				<ul>
+					<li>HTML5 and semantic markup</li>
+					<li>CSS3, Flexbox, and Grid</li>
+					<li>JavaScript (ES6+)</li>
+					<li>Accessibility and ARIA</li>
+					<li>Responsive design</li>
+					<li>Git and GitHub</li>
+				</ul>
+			</section>
+			<section id="contact">
+				<h2>Contact</h2>
+				<form id="contact-form" novalidate>
+					<label for="name">Name</label>
+					<input
+						id="name"
+						name="name"
+						type="text"
+						autocomplete="name"
+						aria-describedby="name-error"
+						required
+					/>
+					<span class="field-error" id="name-error" aria-live="polite"></span>
+					<label for="email">Email</label>
+					<input
+						id="email"
+						name="email"
+						type="email"
+						autocomplete="email"
+						aria-describedby="email-error"
+						required
+					/>
+					<span class="field-error" id="email-error" aria-live="polite"></span>
+					<label for="message">Message</label>
+					<textarea
+						id="message"
+						name="message"
+						rows="5"
+						aria-describedby="message-error"
+						required
+					></textarea>
+					<span class="field-error" id="message-error" aria-live="polite"></span>
+					<p class="form-status" role="status" aria-live="polite"></p>
+					<button type="submit">Send Message</button>
+				</form>
+			</section>
+		</main>
+		<footer>
+			<p>Copyright 2026 Alex Rivera</p>
+		</footer>
+		<div class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" hidden>
+			<div class="lightbox__content">
+				<button
+					class="lightbox__close"
+					type="button"
+					aria-label="Close image"
+					data-lightbox-close
+				>
+					Close
+				</button>
+				<img class="lightbox__image" src="" alt="" />
+				<p class="lightbox__caption"></p>
+			</div>
+		</div>
+		<script src="script.js"></script>
+	</body>
+</html>
